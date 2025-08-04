@@ -3,7 +3,7 @@
 ## Dataset: Customer Personality Analysis
 - Source: [Kaggle - Customer Personality Analysis](https://www.kaggle.com/datasets/imakash3011/customer-personality-analysis)
 - This dataset contains customer-related attributes including demographics, purchase behavior, campaign responses, and more. It is ideal for customer segmentation and behavior analysis.
-- 
+
 ## Objective
 To clean and preprocess the dataset to make it ready for analysis and modeling. The focus was on handling missing values, correcting data types, and removing inconsistencies.
 
@@ -11,7 +11,7 @@ To clean and preprocess the dataset to make it ready for analysis and modeling. 
 - Python
 - Pandas
 - Jupyter Notebook
-- 
+
 ## Steps Performed
 ### 1. **Handled Missing Values**
 - Removed rows where the `Income` column was null (`NaN`) to ensure data reliability in financial-based analysis.
